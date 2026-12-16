@@ -1,10 +1,10 @@
-Petri Lab: Grow Your First Colony
+## Petri Lab: Grow Your First Colony
 
-1. Overview
+## 1. Overview
 
 This project is a simple simulation of a microbial colony written in Java. The Microbe class represents individual microbes, while the PetriDish class manages a collection of microbes using an array. Microbes can eat, consume energy, reproduce and die. The simulation runs for eight ticks and displays the colony's condition after each tick. The project also includes twelve tests.
 
-2. Compile and Run
+## 2. Compile and Run
 
 Requirements: Java 17 or higher.
 
@@ -20,24 +20,24 @@ Run the tests:
 
 java -cp out PetriTests
 
-3. Results and class diagram
+## 3. Results and class diagram
 
-Simulation Results
+## Simulation Results
 
 ![Simulation results](docs/screenshots/main.png)
 
 
-Test Results
+## Test Results
 
 ![Test results](docs/screenshots/tests.png)
 
 All 12 tests passed successfully.
 
-UML Class Diagram
+## UML Class Diagram
 
 ![UML diagram](docs/classes.png)
 
-4. Reflection
+## 4.  Reflection
 
 Why are there no setters for species, energy and generation?
 
@@ -51,6 +51,6 @@ What bug did I encounter and how did I fix it?
 
 One problem was incorrect placement of curly brackets. I accidentally closed the main method before adding all the statements. This caused compilation errors. I fixed the problem by moving the closing bracket to the correct position.
 
-5. AI Use
+## 5.  AI Use
 
 I compiled the Java classes and set up the project. I used ChatGPT to explain me the Java concepts, fix errors on code, implementations and test cases, identify syntax errors, and guided me to create the README structure. I typed the Java code in IntelliJ IDEA and ran the simulation and tests.
